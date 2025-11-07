@@ -1,0 +1,20 @@
+<h2>{{ datos?.nombre }}</h2>
+<p><strong>Ocupación:</strong> {{ datos?.ocupacion }}</p>
+<p><strong>Origen:</strong> {{ datos?.origen }}</p>
+
+<h3>Habilidades</h3>
+<ul>
+  <li *ngFor="let habilidad of datos?.habilidades">{{ habilidad }}</li>
+</ul>
+
+<h3>Aliados</h3>
+<ul>
+  <li *ngFor="let aliado of datos?.aliados">{{ aliado }}</li>
+</ul>
+
+<h3>Enemigos</h3>
+<ul>
+  <li *ngFor="let enemigo of datos?.enemigos_principales">{{ enemigo }}</li>
+</ul>
+
+<p><strong>Descripción:</strong> {{ datos?.descripcion }}</p>

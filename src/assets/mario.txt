@@ -1,0 +1,25 @@
+[
+  {
+    "nombre": "Mario Bros",
+    "ocupacion": "Fontanero",
+    "origen": "Reino Champiñón",
+    "habilidades": [
+      "Saltar",
+      "Lanzar bolas de fuego",
+      "Aumentar de tamaño con un super hongo",
+      "Obtener vidas extra con monedas"
+    ],
+    "enemigos_principales": [
+      "Bowser",
+      "Goomba",
+      "Koopa Troopa"
+    ],
+    "aliados": [
+      "Luigi",
+      "Princesa Peach",
+      "Toad",
+      "Yoshi"
+    ],
+    "descripcion": "Mario Bros es un personaje icónico de los videojuegos creado por Nintendo. Es un valiente fontanero que recorre distintos mundos para rescatar a la Princesa Peach del villano Bowser."
+  }
+]

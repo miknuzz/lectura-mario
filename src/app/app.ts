@@ -1,11 +1,10 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { MarioComponent } from './mario/mario';
 
 @Component({
   selector: 'app-root',
-  imports: [],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [MarioComponent],
+  template: `<app-mario />`
 })
-export class App {
-  protected readonly title = signal('lectura-mario');
-}
+export class AppComponent {}
